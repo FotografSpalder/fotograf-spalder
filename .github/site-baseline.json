@@ -319,6 +319,7 @@
         "Viktig om pris og bilder: Prisen du velger under gjelder fotograferingsoppdraget og inkluderer kun det antallet digitale bilder som står oppført på pris-siden. Ekstra bilder uten vannmerke koster 350 kr for mobil/sosiale medier, 500 kr i høy oppløsning eller 700 kr som fulloppløselig ferdigredigert JPEG. Komplett digital pakke koster 6 500 kr ved ordinære fotograferinger og mindre private oppdrag. Ved bryllup og større arrangementer avtales komplett galleri separat. Utvalgte vannmerkede delingsbilder kan lastes ned gratis fra egen «Gratis bilder»-fane i FotoSky.",
         "Dette er en forespørsel – ikke en ferdig reservasjon. Når forespørselen er godkjent, betaler du 30 % av fotograferingsprisen i forskudd. Ønsket dato er først reservert når forskuddet er registrert betalt.",
         "Slik betales resten: Etter fotograferingen klargjøres det private galleriet hos FotoSky. De resterende 70 % av fotograferingsprisen betales via FotoSky før galleriet kan åpnes. Når restbeløpet er betalt, får du tilgang til galleriet og kan velge inkluderte bilder og eventuelle tillegg.",
+        "Betalingsalternativer: Ved betaling med en betalingslenke fra Stripe kan du betale med kort eller velge Klarna når alternativet vises. Restbeløpet og eventuelle tillegg betales via FotoSky med betalingsalternativene som vises der. Har du spørsmål om faktura eller andre betalingsmåter, ta kontakt før du bestiller. Les mer om betaling.",
         "Grunnpakke – 3200 kr – 3 bilder inkludert",
         "Favorittpakke – 4500 kr – 5 bilder inkludert",
         "Totalpakke – 8000 kr – 10 bilder inkludert",
@@ -689,8 +690,9 @@
         }
       ],
       "commercial": [
-        "Portefølje Se flere bilder og få en følelse av stilen og uttrykket jeg jobber med. Se bilder Priser Få full oversikt over pakker, priser og hva du får inkludert. Se priser Book fotografering Send en forespørsel direkte – raskt, enkelt og uforpliktende. Book nå",
-        "Få full oversikt over pakker, priser og hva du får inkludert."
+        "Portefølje Se flere bilder og få en følelse av stilen og uttrykket jeg jobber med. Se bilder Priser Få full oversikt over pakker, priser og hva du får inkludert. Ved betaling via Stripe kan du betale med kort eller Klarna når alternativet vises. Se hvordan forskudd og restbetaling fungerer på prissiden. Se priser Book fotografering Send en forespørsel direkte – raskt, enkelt og uforpliktende. Book nå",
+        "Få full oversikt over pakker, priser og hva du får inkludert.",
+        "Ved betaling via Stripe kan du betale med kort eller Klarna når alternativet vises. Se hvordan forskudd og restbetaling fungerer på prissiden."
       ],
       "booking_options": [],
       "forms": []
@@ -894,6 +896,7 @@
         "Betal 70 % i FotoSky",
         "Når det private galleriet er klargjort, betaler du de resterende 70 % av fotograferingsprisen via FotoSky for å åpne galleriet.",
         "Når restbeløpet er betalt, får du tilgang til galleriet. Der velger du bildene som er inkludert i pakken og kan kjøpe eventuelle tillegg separat.",
+        "Forskuddet på 30 % betales etter godkjent booking. Restbeløpet på 70 % og eventuelle tillegg betales via FotoSky, med betalingsalternativene som vises der. Har du spørsmål om faktura eller andre betalingsmåter, ta kontakt før du bestiller.",
         "1800 kr",
         "1 digitalt bilde inkludert",
         "Flere bilder og fulloppløselige bilder er ikke inkludert og kjøpes separat.",
