@@ -21,7 +21,9 @@ test('arrangementssiden har komplett SEO- og innholdskontrakt', () => {
 
 test('arrangementssiden bruker 18 lokale fotografier med dimensjoner og lazy loading i galleriet', () => {
   const html = fs.readFileSync(pagePath, 'utf8');
-  const imageTags = [...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag);
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main, 'Mangler hovedinnhold med arrangementsbilder');
+  const imageTags = [...main.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag);
   assert.equal(imageTags.length, 18);
   assert.equal(imageTags.filter((tag) => tag.includes('loading="lazy"')).length, 17);
   for (const tag of imageTags) {

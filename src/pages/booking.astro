@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import BookingOptions from '../components/BookingOptions.astro';
 import { data, grouped, bookingTerms } from '../lib/services';
 const { services, digital, rules } = data;
@@ -262,6 +263,8 @@ const terms = bookingTerms(data);
       Opplysningene du sender inn brukes for å svare på bookingforespørselen og planlegge et eventuelt fotooppdrag. Skjemaet sendes via Formspree. <a href="personvern.html">Les personvernerklæringen</a>.
     </div>
 
+    <PaymentLogos />
+
     <form id="bookingForm">
       <p class="small">Felt merket med <span class="required">*</span> er obligatoriske. Du trenger ikke ha alle detaljer klare for å sende en forespørsel.</p>
 
@@ -334,5 +337,8 @@ const terms = bookingTerms(data);
     <a href="priser.html" class="button secondary">Se priser og pakkeinnhold</a>
     <a href="index.html" class="button secondary">← Tilbake til forsiden</a>
   </div>
+  <footer>
+    <PaymentLogos compact />
+  </footer>
 </body>
 </html>
