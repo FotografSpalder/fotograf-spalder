@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../../components/PaymentLogos.astro';
 import { data, grouped } from '../../lib/services';
 const { restoration, currency } = data;
 const canonical = 'https://www.fotograf-spalder.com/restaurering-gamle-bilder/';
@@ -184,6 +185,8 @@ const inquiryEmail = 'mailto:fotograf.spalder@outlook.com?subject=Vurdering%20av
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p><p><a href="../personvern.html">Personvern og informasjonskapsler</a></p></div></footer>
+  <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p><p><a href="../personvern.html">Personvern og informasjonskapsler</a></p></div>
+    <PaymentLogos compact />
+  </footer>
 </body>
 </html>

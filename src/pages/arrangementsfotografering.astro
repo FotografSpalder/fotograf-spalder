@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import { data, formatPrice } from '../lib/services';
 
 const canonical = 'https://www.fotograf-spalder.com/arrangementsfotografering.html';
@@ -348,6 +349,7 @@ const portfolioImages = [
       <p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p>
       <p><a href="personvern.html">Personvern og informasjonskapsler</a></p>
     </div>
+    <PaymentLogos compact />
   </footer>
 </body>
 </html>

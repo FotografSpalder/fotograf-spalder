@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import { data, grouped, formatImages, formatPrice, serviceContent, json } from '../lib/services';
 const { services, digital, rules, currency } = data;
 ---
@@ -177,6 +178,8 @@ const { services, digital, rules, currency } = data;
     </section>
   </main>
 
-  <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p><p><a href="personvern.html">Personvern og informasjonskapsler</a></p></div></footer>
+  <footer class="footer"><div class="container footer-row"><p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p><p><a href="personvern.html">Personvern og informasjonskapsler</a></p></div>
+    <PaymentLogos compact />
+  </footer>
 </body>
 </html>

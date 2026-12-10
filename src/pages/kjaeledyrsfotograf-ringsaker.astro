@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import { data, grouped, formatPrice, serviceContent, json } from '../lib/services';
 const { services, digital, currency } = data;
 ---
@@ -908,6 +909,7 @@ const { services, digital, currency } = data;
       <p>© <span id="year"></span> Fotograf Spalder. Alle rettigheter reservert.</p>
       <p>Kjæledyrsfotograf i Ringsaker, Brumunddal og Innlandet.</p>
     </div>
+    <PaymentLogos compact />
   </footer>
 </body>
 </html>

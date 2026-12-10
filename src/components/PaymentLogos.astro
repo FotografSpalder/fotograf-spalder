@@ -1,0 +1,112 @@
+---
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<div class:list={["payment-logos", { compact }]}>
+  <p class="payment-label">Trygg og fleksibel betaling</p>
+  <div class="logo-row">
+    <div class="logo-tile">
+      <img src="/assets/payment/stripe.svg" alt="Stripe" width="100" height="36" decoding="async" />
+    </div>
+    <div class="logo-tile klarna">
+      <img src="/assets/payment/klarna.svg" alt="Klarna" width="100" height="36" decoding="async" />
+    </div>
+  </div>
+  <p class="payment-description">
+    {compact ? "Klarna når tilgjengelig" : "Betal med kort eller Klarna via Stripe når alternativet vises."}
+  </p>
+</div>
+
+<style>
+  .payment-logos {
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 16px;
+    background: rgba(255,255,255,.04);
+    text-align: center;
+  }
+
+  .payment-logos .payment-label {
+    margin: 0 0 .85rem;
+    color: #fde68a;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .logo-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .65rem;
+  }
+
+  .logo-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 112px;
+    height: 56px;
+    padding: 10px;
+    box-sizing: border-box;
+    background: #fff;
+    border-radius: 10px;
+  }
+
+  .logo-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .klarna {
+    background: #ffa8cd;
+  }
+
+  .payment-description {
+    color: #cbd5e1;
+    font-size: .85rem;
+    margin: .85rem 0 0;
+  }
+
+  .compact {
+    width: fit-content;
+    max-width: calc(100% - 2rem);
+    box-sizing: border-box;
+    margin: .75rem auto;
+    padding: .65rem;
+  }
+
+  .compact .logo-tile {
+    width: 76px;
+    height: 40px;
+    padding: 7px;
+  }
+
+  .compact .payment-description {
+    margin: .4rem 0 0;
+    font-size: .75rem;
+  }
+
+  .compact .payment-label {
+    margin-bottom: .5rem;
+    font-size: .85rem;
+  }
+
+  @media (max-width: 480px) {
+    .logo-tile {
+      width: 88px;
+      height: 46px;
+    }
+
+    .logo-row {
+      gap: .45rem;
+    }
+  }
+</style>

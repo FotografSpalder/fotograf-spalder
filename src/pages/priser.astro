@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import { data, grouped, formatImages, formatPrice, serviceContent } from '../lib/services';
 const { services, extras, digital, restoration, rules } = data;
 ---
@@ -304,6 +305,8 @@ Her finner du priser på kjæledyrfotografering, portrett, familiefoto, bryllup,
     <strong>Bildene som er inkludert i pakken velges uten ekstra kostnad. Flere bilder uten vannmerke og eventuell komplett digital pakke kjøpes separat i FotoSky.</strong>
   </p>
 </div>
+
+<PaymentLogos />
 
 <!-- PAYMENT_FLOW_30_70 -->
 <div class="steps" aria-label="Slik fungerer betaling og levering">
@@ -714,5 +717,8 @@ De fleste velger {services['pet-standard'].name}, Familiefoto eller Favorittpakk
 
 </div>
 
+  <footer>
+    <PaymentLogos compact />
+  </footer>
 </body>
 </html>

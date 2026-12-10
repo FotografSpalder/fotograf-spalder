@@ -1,4 +1,5 @@
 ---
+import PaymentLogos from '../components/PaymentLogos.astro';
 import { data, derived, json } from '../lib/services';
 const { currency } = data;
 const computed = derived(data);
@@ -904,6 +905,8 @@ Jeg hjelper deg å få bilder som faktisk betyr noe – enten det er kjæledyret
             <a class="button primary" href="booking.html">Book fotografering</a>
             <a class="button secondary" href="portfolio.html">Se portefølje</a>
           </div>
+
+          <PaymentLogos />
 
           <div class="stats">
             <div class="stat">
