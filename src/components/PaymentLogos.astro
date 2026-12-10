@@ -16,11 +16,9 @@ const { compact = false } = Astro.props;
       <img src="/assets/payment/klarna.svg" alt="Klarna" width="100" height="36" decoding="async" />
     </div>
   </div>
-  {!compact && (
-    <p class="payment-description">
-      Betal med kort eller Klarna via Stripe når alternativet vises.
-    </p>
-  )}
+  <p class="payment-description">
+    {compact ? "Klarna når tilgjengelig" : "Betal med kort eller Klarna via Stripe når alternativet vises."}
+  </p>
 </div>
 
 <style>
@@ -89,6 +87,11 @@ const { compact = false } = Astro.props;
     width: 76px;
     height: 40px;
     padding: 7px;
+  }
+
+  .compact .payment-description {
+    margin: .4rem 0 0;
+    font-size: .75rem;
   }
 
   .compact .payment-label {

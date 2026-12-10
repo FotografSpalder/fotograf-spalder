@@ -29,6 +29,7 @@ test('betalingslogoene står ved bestilling og i undersidenes bunntekst', () => 
     const footer = read(name).match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1];
     assert.ok(footer, name);
     assert.match(footer, /\bpayment-logos compact\b/);
+    assert.match(footer, /Klarna når tilgjengelig/);
     for (const brand of assets) assert.ok(footer.includes(`alt="${brand}"`), name);
   }
   for (const brand of assets) assert.match(read(`assets/payment/${brand.toLowerCase()}.svg`), /<svg\b/);
